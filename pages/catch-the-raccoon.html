@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catch the Raccoon | H.L.U.</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/catch-the-raccoon.css">
+</head>
+
+<body class="raccoon-page">
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <p class="small-label">HEIM'S LITTLE UNIVERSE</p>
+            <h1>Catch the Raccoon!</h1>
+            <p class="game-description">
+                There's a little thief wandering around...
+                Can you catch it?
+            </p>
+        </header>
+
+        <section class="game-info">
+            <div class="score">
+                <span>Raccoons caught</span>
+                <strong id="score">0 / 10</strong>
+            </div>
+
+            <div class="timer">
+                <span>Time left</span>
+                <strong id="timer">30s</strong>
+            </div>
+        </section>
+
+        <section class="game-area" id="game-area">
+
+            <div class="game-message" id="game-message">
+                Press start to catch the raccoon!
+            </div>
+
+            <button
+            class="raccoon"
+            id="raccoon"
+            aria-label="Catch the raccoon"
+    hidden >
+    <img
+        src="../assets/images/raccoon.gif"
+        alt="A little raccoon"
+    >
+</button>
+
+        </section>
+        <button class="button" id="start-game">
+            Start playing ✧
+        </button>
+        <p class="game-footer">
+            made with love by Mil8s ♡
+        </p>
+    </main>
+    <script src="../js/catch-the-raccoon.js"></script>
+
+   <!-- BOTTOM NAV -->
+
+    
+    <nav class="bottom-nav">
+        <a href="../index.html">Home</a>
+        <a href="../menu.html">Universe</a>
+        <a href="../pages/minigames.html">Games</a>
+        <a href="../secret.html">Surprise</a>
+    </nav>
+
+</body>
+</html>

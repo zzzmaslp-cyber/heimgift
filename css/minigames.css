@@ -1,0 +1,255 @@
+
+/* PAGE */
+
+.minigames-page {
+    min-height: 100vh;
+    padding: 55px 20px 120px;
+}
+
+.minigames-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+
+/* HEADER */
+
+.minigames-header {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.minigames-header h1 {
+    font-family: var(--font-title);
+    font-size: clamp(3rem, 8vw, 5rem);
+    color: var(--white);
+    margin: 10px 0;
+}
+
+.subtitle {
+    color: var(--light-gray);
+    font-size: .95rem;
+}
+
+.header-decoration {
+    color: var(--blue-light);
+    margin-top: 20px;
+    letter-spacing: 5px;
+}
+
+
+/* INTRO */
+
+.games-intro {
+    text-align: center;
+    max-width: 550px;
+    margin: 0 auto 35px;
+}
+
+.intro-label {
+    font-size: .7rem;
+    letter-spacing: .2em;
+    color: var(--blue-light);
+}
+
+.games-intro h2 {
+    font-family: var(--font-title);
+    font-size: 2.4rem;
+    color: var(--white);
+    margin: 8px 0;
+}
+
+.games-intro p {
+    color: var(--light-gray);
+    font-size: .9rem;
+    line-height: 1.7;
+}
+
+
+/* GRID */
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* CARDS */
+
+.game-card {
+    display: block;
+    background: var(--white);
+    color: var(--black);
+    text-decoration: none;
+    overflow: hidden;
+    box-shadow: var(--soft-shadow);
+    transition: .3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-7px) rotate(-1deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,.25);
+}
+
+
+/* IMAGE AREA */
+
+.game-image {
+    position: relative;
+    height: 190px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-bottom: 5px solid white;
+}
+
+.raccoon-image {
+    background:
+        radial-gradient(circle, rgba(255,255,255,.3) 1px, transparent 1px),
+        #789BC4;
+    background-size: 12px 12px;
+}
+
+.mystery-image {
+    background: #263F65;
+}
+
+.puzzle-image {
+    background: #A9C6E8;
+}
+
+.game-emoji {
+    font-size: 5rem;
+    transition: .3s ease;
+}
+
+.game-card:hover .game-emoji {
+    transform: scale(1.15) rotate(8deg);
+}
+
+.game-number {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    font-family: var(--font-title);
+    font-size: 1.3rem;
+    color: white;
+}
+
+.game-sticker,
+.coming-label {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 6px 10px;
+    background: white;
+    color: var(--blue-deep);
+    font-size: .65rem;
+    letter-spacing: .08em;
+    transform: rotate(-4deg);
+}
+
+
+/* CONTENT */
+
+.game-content {
+    padding: 20px;
+}
+
+.game-category {
+    color: var(--blue-dark);
+    font-size: .65rem;
+    letter-spacing: .14em;
+    margin-bottom: 7px;
+}
+
+.game-content h3 {
+    font-family: var(--font-title);
+    font-size: 1.7rem;
+    color: var(--black);
+    margin-bottom: 8px;
+}
+
+.game-content > p:not(.game-category) {
+    font-size: .8rem;
+    color: var(--dark-gray);
+    line-height: 1.6;
+    min-height: 50px;
+}
+
+.play-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--blue-dark);
+    font-size: .8rem;
+    font-weight: bold;
+}
+
+
+/* LOCKED CARDS */
+
+.coming-soon {
+    cursor: default;
+}
+
+.coming-soon:hover {
+    transform: translateY(-3px);
+}
+
+.coming-soon .game-image {
+    filter: saturate(.65);
+}
+
+.coming-soon .game-content {
+    opacity: .75;
+}
+
+
+/* FOOTER */
+
+.minigames-footer {
+    text-align: center;
+    margin-top: 75px;
+    color: var(--light-gray);
+}
+
+.minigames-footer p {
+    font-family: var(--font-script);
+    font-size: 1.7rem;
+}
+
+.minigames-footer span {
+    font-size: .6rem;
+    letter-spacing: .2em;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .minigames-page {
+        padding: 35px 15px 110px;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+        max-width: 370px;
+        margin: auto;
+    }
+
+    .game-image {
+        height: 180px;
+    }
+
+    .minigames-header {
+        margin-bottom: 45px;
+    }
+}

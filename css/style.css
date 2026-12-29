@@ -1,0 +1,89 @@
+
+.welcome-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.welcome-screen {
+    width: min(90%, 650px);
+    padding: 35px 15px;
+    transition: opacity .5s ease, transform .5s ease;
+}
+
+.welcome-message {
+    margin: 15px 0 25px;
+}
+
+.gift-container {
+    width: 180px;
+    height: 170px;
+    margin: 35px auto;
+    position: relative;
+}
+
+.gift {
+    position: absolute;
+    bottom: 0;
+    left: 25px;
+    width: 130px;
+    height: 110px;
+}
+
+.gift-box {
+    position: absolute;
+    bottom: 0;
+    width: 130px;
+    height: 90px;
+    background: #263F65;
+    border: 3px solid white;
+}
+
+.gift-box::after {
+    content: "";
+    position: absolute;
+    left: 48px;
+    width: 25px;
+    height: 100%;
+    background: #DCE5F1;
+}
+
+.gift-lid {
+    position: absolute;
+    z-index: 2;
+    top: 10px;
+    left: -8px;
+    width: 146px;
+    height: 25px;
+    background: #172432;
+    border: 2px solid white;
+    transform-origin: left bottom;
+    transition: transform .7s ease;
+}
+
+.gift-bow {
+    position: absolute;
+    z-index: 3;
+    top: -30px;
+    left: 48px;
+    font-size: 35px;
+}
+
+.gift-container.opening .gift-lid {
+    transform: translate(-15px, -55px) rotate(-25deg);
+}
+
+.gift-container.opening .gift {
+    animation: gift-bounce .7s ease;
+}
+
+@keyframes gift-bounce {
+    50% { transform: translateY(-15px); }
+}
+
+.welcome-screen.leaving {
+    opacity: 0;
+    transform: scale(.95);
+    pointer-events: none;
+}

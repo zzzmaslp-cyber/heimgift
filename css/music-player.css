@@ -1,0 +1,347 @@
+
+/* ========================================
+   H.L.U. — MUSIC PLAYER
+   Classic iPod Edition
+======================================== */
+
+.music-player-page {
+    min-height: 100vh;
+    background: #101820;
+    color: #e5edf5;
+    font-family: Arial, sans-serif;
+}
+
+.music-container {
+    width: min(100% - 32px, 850px);
+    margin: 0 auto;
+    padding: 35px 0;
+}
+
+/* HEADER */
+
+.music-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #9aafc2;
+}
+
+.back-link {
+    color: #d7e6f3;
+    text-decoration: none;
+    letter-spacing: 0;
+    font-size: 13px;
+}
+
+.back-link:hover {
+    color: white;
+}
+
+/* IPOD */
+
+.ipod-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 55px;
+}
+
+.ipod {
+    width: 310px;
+    padding: 24px 20px 30px;
+    border-radius: 28px;
+    background: linear-gradient(
+        135deg,
+        #e2e7eb,
+        #aab5c0 45%,
+        #d7dfe6
+    );
+    border: 1px solid #f1f4f6;
+    box-shadow:
+        0 25px 55px #0008,
+        inset 0 2px 4px #ffffffaa;
+}
+
+/* SCREEN */
+
+.ipod-screen {
+    background: #172b42;
+    border: 5px solid #8798a8;
+    border-radius: 5px;
+    overflow: hidden;
+    color: #f1f6fa;
+    box-shadow: inset 0 0 12px #0008;
+}
+
+.screen-topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    background: #29435e;
+    border-bottom: 1px solid #57718a;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.screen-content {
+    padding: 14px;
+}
+
+.album-cover {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    background: #30475e;
+    border: 2px solid #6c8299;
+}
+
+.song-information {
+    margin-top: 13px;
+}
+
+.song-information h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.song-information p {
+    margin: 5px 0 0;
+    color: #b5c9db;
+    font-size: 12px;
+}
+
+/* PROGRESS */
+
+.progress-container {
+    margin-top: 17px;
+}
+
+#progress-bar {
+    width: 100%;
+    height: 4px;
+    accent-color: #d7e9f7;
+    cursor: pointer;
+}
+
+.time-display {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    color: #c2d2e0;
+    font-size: 9px;
+}
+
+/* CLICK WHEEL */
+
+.ipod-wheel {
+    position: relative;
+    width: 185px;
+    height: 185px;
+    margin: 28px auto 0;
+    border-radius: 50%;
+    background: linear-gradient(
+        145deg,
+        #f5f6f7,
+        #c6ced5
+    );
+    box-shadow:
+        inset 0 3px 7px #ffffff,
+        inset 0 -4px 8px #7e8b97,
+        0 4px 8px #52606c;
+}
+
+.wheel-menu {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    font-weight: bold;
+    color: #4c5b69;
+    cursor: pointer;
+}
+
+.wheel-button {
+    position: absolute;
+    border: none;
+    background: transparent;
+    color: #465767;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.wheel-button:hover {
+    color: #172b42;
+    transform: scale(1.15);
+}
+
+.wheel-prev {
+    left: 19px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.wheel-next {
+    right: 19px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.wheel-play {
+    bottom: 19px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.wheel-center {
+    position: absolute;
+    width: 66px;
+    height: 66px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: linear-gradient(
+        145deg,
+        #d0d7dd,
+        #aab5bf
+    );
+    border: 1px solid #9ba8b3;
+    box-shadow:
+        inset 0 2px 4px #ffffffaa,
+        0 2px 4px #71808c;
+}
+
+/* PLAYLIST */
+
+.playlist-section {
+    margin: 0 auto;
+    max-width: 620px;
+}
+
+.playlist-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.playlist-heading p {
+    margin: 0 0 5px;
+    color: #91a8bd;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.playlist-heading h2 {
+    margin: 0;
+    font-size: 23px;
+}
+
+#song-count {
+    color: #91a8bd;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.playlist {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.song-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 10px;
+    border: 1px solid #293b4d;
+    border-radius: 8px;
+    background: #17232f;
+    cursor: pointer;
+    transition: background 0.2s, border 0.2s;
+}
+
+.song-item:hover,
+.song-item.active {
+    background: #22384e;
+    border-color: #66839f;
+}
+
+.song-item img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #30475e;
+}
+
+.song-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.song-item-info h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.song-item-info p {
+    margin: 5px 0 0;
+    color: #a0b2c3;
+    font-size: 11px;
+}
+
+.song-item-duration {
+    color: #a0b2c3;
+    font-size: 10px;
+}
+
+/* FOOTER */
+
+.music-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 50px;
+    color: #8298ab;
+    font-size: 11px;
+}
+
+.music-footer p {
+    margin: 0;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .music-container {
+        padding-top: 22px;
+    }
+
+    .music-header {
+        font-size: 9px;
+    }
+
+    .ipod {
+        width: min(310px, 100%);
+    }
+
+    .playlist-heading h2 {
+        font-size: 20px;
+    }
+
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Player | H.L.U.</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/music-player.css">
+
+    <script src="../js/music-player.js" defer></script>
+</head>
+
+<body class="music-player-page">
+
+    <main class="music-container">
+
+        <header class="music-header">
+            <a href="../index.html" class="back-link">← Back to H.L.U.</a>
+            <p>H.L.U. / MUSIC COLLECTION</p>
+        </header>
+
+        <section class="ipod-wrapper">
+
+            <div class="ipod">
+
+                <div class="ipod-screen">
+
+                    <div class="screen-topbar">
+                        <span>NOW PLAYING</span>
+                        <span>▰</span>
+                    </div>
+
+                    <div class="screen-content">
+
+                        <img
+                            src="../assets/images/default-cover.jpg"
+                            alt="Album cover"
+                            class="album-cover"
+                            id="album-cover"
+                        >
+
+                        <div class="song-information">
+                            <h2 id="song-title">I'm Like a Lawyer</h2>
+                            <p id="song-artist">Fall Out Boy</p>
+                        </div>
+
+                        <div class="progress-container">
+                            <input
+                                type="range"
+                                id="progress-bar"
+                                min="0"
+                                max="100"
+                                value="0"
+                            >
+
+                            <div class="time-display">
+                                <span id="current-time">0:00</span>
+                                <span id="duration">0:00</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="ipod-wheel">
+
+                    <span class="wheel-menu" id="wheel-menu">MENU</span>
+
+                    <button class="wheel-button wheel-prev"
+                        id="previous-button"
+                        aria-label="Previous song">◀</button>
+
+                    <button class="wheel-button wheel-next"
+                        id="next-button"
+                        aria-label="Next song">▶</button>
+
+                    <button class="wheel-button wheel-play"
+                        id="play-pause-button"
+                        aria-label="Play or pause">▶</button>
+
+                    <button class="wheel-button wheel-center"
+                        id="center-button"
+                        aria-label="Select or play"> </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="playlist-section">
+
+            <div class="playlist-heading">
+                <div>
+                    <p>YOUR COLLECTION</p>
+                    <h2>Music Library</h2>
+                </div>
+
+                <span id="song-count">00 SONGS</span>
+            </div>
+
+            <div class="playlist" id="playlist">
+
+                <!-- Songs will be generated with JavaScript -->
+
+            </div>
+
+        </section>
+
+        <footer class="music-footer">
+            <p>Made with love · H.L.U.</p>
+            <span>♡</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>

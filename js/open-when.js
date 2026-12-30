@@ -19,17 +19,17 @@ Espero que puedas darte un descansin, hacer algo que te guste y recordar que un 
 
 Eres una personita muy especial y mereces muchas cosas bonitas.
 
-Te mando un montón de cariño. ♡`
+Te qro heineken. ♡`
     },
 
     {
         title: "Open when you need a laugh",
         subtitle: "Just because",
-        message: `HOLA JAJAJA.
+        message: `HOLA
 
 Si abriste esta carta, probablemente necesitas reírte un poquito.
 
-Solo recuerda mi relacion con el señor diabolo, o los copys, tu sueño en que eras un transformer
+Solo recuerda mi fic con el señor diabolo, o los copys, tu sueño en que eras un transformer
 
 Espero que encuentres algo que te haga reír hoy. Y si no, siempre podemos hablar.
 
@@ -53,7 +53,7 @@ Siempre que quieras. hablame ♡`
     {
         title: "Open when you need motivation",
         subtitle: "You can do it!",
-        message: `HEY, YOU!
+        message: `HEINEKENNNN!
 
 Sé que a veces las cosas pueden parecer demasiado complicadas, pero quiero recordarte que no necesitas resolverlo todo de una sola vez.
 
